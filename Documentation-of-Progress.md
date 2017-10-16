@@ -98,4 +98,4 @@ During the week commencing 09/10, we started testing using the interactive table
 [Digital Prototype Demo (No Touchscreen)](https://drive.google.com/open?id=0BzpCenDzhk7VMWRxOGE2cmpkNU0)
 
 ### User Testing (Digital Prototype)
-Planned for 22/10/17 - to be updated. 
+Planned for 22/10 - this section to be updated after testing. 
