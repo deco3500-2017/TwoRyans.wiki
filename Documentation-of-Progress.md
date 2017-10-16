@@ -1,7 +1,7 @@
 # ZORE
 
 ## The Process So Far
-### Paper Prototype & User Testing
+### Paper Prototype
 
 08/09/17:   
 On the week commencing 04/09/17 (Workshop on 05/09), we designed and constructed our paper prototype. We designed two games for our users to test, and will observe the outcomes. The first activity is a grammar-based game that involves categorising 'random' words into four groups (adjectives, nouns, verbs, and pronouns). Users are to be instructed to flip over cards and designate the correct section in which to place the cards. A 'button' situated in the middle of the table is intended to be used upon completion of the task. The second game we created was within the mathematics domain, and requires students to 
@@ -11,3 +11,60 @@ See the two below images of the paper prototype:
 ![Paper Prototype Img1](https://puu.sh/xZdKA/cf59e41865.JPG)    
 ![Paper Prototype Img2](https://puu.sh/xZe9d/ca0eafc5fa.JPG)
 
+### User Testing
+
+11t/09/17:   
+On Sunday the 10th of September, we visited a Sunday School in Acacia Ridge to conduct our first round of user testing using our paper prototype. We obtained consent from the parents of four children ranging in ages from six to eleven, and after (very) briefly instructing them on how to use the 'table', we observed their behaviours and interactions. See below the photos and videos that captured the general process:
+
+![User Testing Img1](https://puu.sh/xZeFs/d820adf7ae.JPG)
+![User Testing Img2](https://puu.sh/xZeG0/297328f3b2.JPG)
+![User Testing Img3](https://puu.sh/xZeGz/ce830d5771.JPG)
+
+These were the shorthand notes that were taken during the process, which have since been turned into more meaningful comments to assist us in the development process:    
+
+Maths game:
+One girl is hanging back
+They don't seem to understand it's the sum to number
+Eventually caught on 
+
+Find it easy
+Enjoy working as a group
+Wish there were more people 
+Prefer picking up cards as opposed to virtual flipping
+Too easy to learn anything 
+"All of us were winners!"
+
+Grammar game:
+They seem confused about grammar 
+Not really working together 
+Seemed more to confirm predetermined answers rather than talk
+Seemed to palm off problem cards to each other 
+Somewhat copying each other 
+
+Tricky
+Grade 5 - seemed to be just right (age group)
+Liked competition
+Liked first game more - liked working as a collective team
+Would enjoy more people on team
+One team discussed, other team delegated
+Face up: liked being able to see the words 
+Cards unsure: one person still decides
+Screen was squashed for space
+
+### Teacher Surveys
+Throughout the weeks commencing 26/09 and 03/10, we conducted teacher surveys. We got in touch with four teachers, with experience ranging from 1 year to over 25 years, to find out how best to integrate our software with their learning environments. The survey questions were as follow: 
+
+How long have you been teaching for?       
+Do you teach the same class for a whole day, or a specific subject (please specify if a specific subject)?        
+How much time would expect to spend preparing an average lesson plan?         
+Describe your current process for drafting a lesson plan?         
+How familiar are you with interactive technologies?       
+Which concept(s) are the least engaging for students in your opinion (please name at least one)?     
+Which concept(s) are the most difficult for students to understand in your opinion (please name at least one)?      
+Which concept(s) are the most engaging for students in your opinion (please name at least one)?      
+What are some challenges you face when trying to facilitate group work in your classroom?       
+What topics do you normally structure group learning activities around?      
+Give one example of a group activity. 
+What do you think are the benefits of group learning activities? 
+What do you think are the pitfalls of group learning activities? 
+ 
