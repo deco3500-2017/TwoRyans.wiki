@@ -9,7 +9,11 @@
 - Started adding touch events.
 - Started adding multimedia cards for game.
 
-**Ryan Dw:**
+**Ryan dW:**
+- Compiled data of teacher surveys (trends, similarities & differences between teachers and their experiences etc)
+- Contacted potential users and arranged a testing date (22/10)
+- Troubleshooting issues with touchscreen 
+- Updated process wiki (ported from Dropbox -> Github)
 
 **Annie:**
 
@@ -24,7 +28,7 @@ See the two below images of the paper prototype:
 ![Paper Prototype Img1](https://puu.sh/xZdKA/cf59e41865.JPG)    
 ![Paper Prototype Img2](https://puu.sh/xZe9d/ca0eafc5fa.JPG)
 
-### User Testing
+### User Testing (Paper Prototype)
 
 11/09/17:   
 On Sunday the 10th of September, we visited a Sunday School in Acacia Ridge to conduct our first round of user testing using our paper prototype. We obtained consent from the parents of four children ranging in ages from six to eleven, and after (very) briefly instructing them on how to use the 'table', we observed their behaviours and interactions. See below the photos and videos that captured the general process:
@@ -64,6 +68,9 @@ These were the shorthand notes that were taken during the process, which have si
 > Cards unsure: one person still decides    
 > Screen was squashed for space    
 
+Lastly, since our target users are under the age of 18, it was paramount that we obtained consent from the guardians of the children, which can be found at the following link:     
+[Consent Forms Paper Prototype Testing](https://drive.google.com/open?id=0BzpCenDzhk7VY2UySTF5Q21Zb3M)
+
 ### Teacher Surveys
 
 05/10/17:
@@ -83,3 +90,12 @@ _Give one example of a group activity. _
 _What do you think are the benefits of group learning activities? _          
 _What do you think are the pitfalls of group learning activities? _
  
+Of the four teachers surveyed, one politely declined to have their audio recorded, but we have a full transcription available at the Google Drive link below. The rest of the audio files can be found at this link:       
+[Teacher Survey Audio Files](https://drive.google.com/open?id=0BzpCenDzhk7VRmhza000bFI1UTA)
+
+### Building the Software (Paper -> Digital Prototype)       
+During the week commencing 09/10, we started testing using the interactive table's screen with mixed results - while the program ran smoothly and as expected, we were unable to properly get the touchscreen aspect to engage, and will investigate this on 17/10. 
+[Digital Prototype Demo (No Touchscreen)](https://drive.google.com/open?id=0BzpCenDzhk7VMWRxOGE2cmpkNU0)
+
+### User Testing (Digital Prototype)
+Planned for 22/10/17 - to be updated. 
