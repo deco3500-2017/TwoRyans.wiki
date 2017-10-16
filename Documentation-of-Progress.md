@@ -30,7 +30,7 @@ See the two below images of the paper prototype:
 
 ### User Testing (Paper Prototype)
 
-11/09/17:   
+11/09/17:     
 On Sunday the 10th of September, we visited a Sunday School in Acacia Ridge to conduct our first round of user testing using our paper prototype. We obtained consent from the parents of four children ranging in ages from six to eleven, and after (very) briefly instructing them on how to use the 'table', we observed their behaviours and interactions. See below the photos and videos that captured the general process:
 
 ![User Testing Img1](https://puu.sh/xZeFs/d820adf7ae.JPG)
@@ -73,7 +73,7 @@ Lastly, since our target users are under the age of 18, it was paramount that we
 
 ### Teacher Surveys
 
-05/10/17:
+05/10/17:      
 Throughout the weeks commencing 26/09 and 03/10, we conducted teacher surveys. We got in touch with four teachers, with experience ranging from 1 year to over 25 years, to find out how best to integrate our software with their learning environments. The survey questions were as follow: 
 
 _How long have you been teaching for?_          
@@ -93,9 +93,11 @@ _What do you think are the pitfalls of group learning activities? _
 Of the four teachers surveyed, one politely declined to have their audio recorded, but we have a full transcription available at the Google Drive link below. The rest of the audio files can be found at this link:       
 [Teacher Survey Audio Files](https://drive.google.com/open?id=0BzpCenDzhk7VRmhza000bFI1UTA)
 
-### Building the Software (Paper -> Digital Prototype)       
+### Building the Software (Paper -> Digital Prototype)  
+09/10/17:          
 During the week commencing 09/10, we started testing using the interactive table's screen with mixed results - while the program ran smoothly and as expected, we were unable to properly get the touchscreen aspect to engage, and will investigate this on 17/10. 
 [Digital Prototype Demo (No Touchscreen)](https://drive.google.com/open?id=0BzpCenDzhk7VMWRxOGE2cmpkNU0)
 
 ### User Testing (Digital Prototype)
+22/10/17:      
 Planned for 22/10 - this section to be updated after testing. 
