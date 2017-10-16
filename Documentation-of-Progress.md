@@ -1,3 +1,5 @@
+
+***
 # ZORE
 
 ## The Process So Far
@@ -13,7 +15,7 @@ See the two below images of the paper prototype:
 
 ### User Testing
 
-11t/09/17:   
+11/09/17:   
 On Sunday the 10th of September, we visited a Sunday School in Acacia Ridge to conduct our first round of user testing using our paper prototype. We obtained consent from the parents of four children ranging in ages from six to eleven, and after (very) briefly instructing them on how to use the 'table', we observed their behaviours and interactions. See below the photos and videos that captured the general process:
 
 ![User Testing Img1](https://puu.sh/xZeFs/d820adf7ae.JPG)
@@ -52,6 +54,8 @@ Cards unsure: one person still decides
 Screen was squashed for space
 
 ### Teacher Surveys
+
+05/10/17:
 Throughout the weeks commencing 26/09 and 03/10, we conducted teacher surveys. We got in touch with four teachers, with experience ranging from 1 year to over 25 years, to find out how best to integrate our software with their learning environments. The survey questions were as follow: 
 
 How long have you been teaching for?       
