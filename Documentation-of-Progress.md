@@ -95,7 +95,7 @@ Of the four teachers surveyed, one politely declined to have their audio recorde
 
 ### Building the Software (Paper -> Digital Prototype)  
 09/10/17:          
-During the week commencing 09/10, we started testing using the interactive table's screen with mixed results - while the program ran smoothly and as expected, we were unable to properly get the touchscreen aspect to engage, and will investigate this on 17/10. 
+During the week commencing 09/10, we started testing using the interactive table's screen with mixed results - while the program ran smoothly and as expected, we were unable to properly get the touchscreen aspect to engage, and will investigate this on 17/10.     
 [Digital Prototype Demo (No Touchscreen)](https://drive.google.com/open?id=0BzpCenDzhk7VMWRxOGE2cmpkNU0)
 
 ### User Testing (Digital Prototype)
