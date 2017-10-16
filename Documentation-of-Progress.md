@@ -58,17 +58,17 @@ These were the shorthand notes that were taken during the process, which have si
 05/10/17:
 Throughout the weeks commencing 26/09 and 03/10, we conducted teacher surveys. We got in touch with four teachers, with experience ranging from 1 year to over 25 years, to find out how best to integrate our software with their learning environments. The survey questions were as follow: 
 
-_How long have you been teaching for?       _
-_Do you teach the same class for a whole day, or a specific subject (please specify if a specific subject)?        _
-_How much time would expect to spend preparing an average lesson plan?         _
-_Describe your current process for drafting a lesson plan?         _
-_How familiar are you with interactive technologies?       _
-_Which concept(s) are the least engaging for students in your opinion (please name at least one)?     _
-_Which concept(s) are the most difficult for students to understand in your opinion (please name at least one)?      _
-_Which concept(s) are the most engaging for students in your opinion (please name at least one)?      _
-_What are some challenges you face when trying to facilitate group work in your classroom?       _
-_What topics do you normally structure group learning activities around?      _
-_Give one example of a group activity. _
-_What do you think are the benefits of group learning activities? _
+_How long have you been teaching for?_          
+_Do you teach the same class for a whole day, or a specific subject (please specify if a specific subject)?_         
+_How much time would expect to spend preparing an average lesson plan? _         
+_Describe your current process for drafting a lesson plan?_         
+_How familiar are you with interactive technologies?_         
+_Which concept(s) are the least engaging for students in your opinion (please name at least one)? _         
+_Which concept(s) are the most difficult for students to understand in your opinion (please name at least one)? _     
+_Which concept(s) are the most engaging for students in your opinion (please name at least one)? _         
+_What are some challenges you face when trying to facilitate group work in your classroom? _         
+_What topics do you normally structure group learning activities around?_         
+_Give one example of a group activity. _         
+_What do you think are the benefits of group learning activities? _          
 _What do you think are the pitfalls of group learning activities? _
  
