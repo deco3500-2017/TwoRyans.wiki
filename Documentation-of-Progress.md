@@ -16,6 +16,9 @@
 - Updated process wiki (ported from Dropbox -> Github)
 
 **Annie:**
+- researched designing for children
+- compiled new colour schemes and fonts
+- rehauled gui + skins of buttons, interactables in unity
 
 ## The Process So Far
 ### Paper Prototype
