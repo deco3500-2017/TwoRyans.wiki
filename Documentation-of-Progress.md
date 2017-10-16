@@ -35,14 +35,14 @@ These were the shorthand notes that were taken during the process, which have si
 > Too easy to learn anything     
 > "All of us were winners!"    
 
-**> Grammar game:    **
+**> Grammar game:**      
 > They seem confused about grammar     
 > Not really working together     
 > Seemed more to confirm predetermined answers rather than talk    
 > Seemed to palm off problem cards to each other     
 > Somewhat copying each other     
 
-**> General comments:     ** 
+**> General comments:**        
 > Quite tricky for three of the four users (grammar game)     
 > Grade 5 - seemed to be just right (age group)    
 > Liked competition    
