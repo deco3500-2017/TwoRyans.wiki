@@ -2,6 +2,17 @@
 ***
 # ZORE
 
+## Standup 3 Agenda
+**Ryan P: **
+- Implemented save/load feature on the prototype.
+- Attempted to test on the multitouch screen.
+- Started adding touch events.
+- Started adding multimedia cards for game.
+
+**Ryan Dw: **
+
+**Annie: **
+
 ## The Process So Far
 ### Paper Prototype
 
