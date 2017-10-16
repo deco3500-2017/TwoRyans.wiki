@@ -24,34 +24,34 @@ On Sunday the 10th of September, we visited a Sunday School in Acacia Ridge to c
 
 These were the shorthand notes that were taken during the process, which have since been turned into more meaningful comments to assist us in the development process:    
 
-Maths game:
-One girl is hanging back
-They don't seem to understand it's the sum to number
-Eventually caught on 
+> Maths game:
+> One girl is hanging back
+> They don't seem to understand it's the sum to number
+> Eventually caught on 
 
-Find it easy
-Enjoy working as a group
-Wish there were more people 
-Prefer picking up cards as opposed to virtual flipping
-Too easy to learn anything 
-"All of us were winners!"
+> Find it easy
+> Enjoy working as a group
+> Wish there were more people 
+> Prefer picking up cards as opposed to virtual flipping
+> Too easy to learn anything 
+> "All of us were winners!"
 
-Grammar game:
-They seem confused about grammar 
-Not really working together 
-Seemed more to confirm predetermined answers rather than talk
-Seemed to palm off problem cards to each other 
-Somewhat copying each other 
+> Grammar game:
+> They seem confused about grammar 
+> Not really working together 
+> Seemed more to confirm predetermined answers rather than talk
+> Seemed to palm off problem cards to each other 
+> Somewhat copying each other 
 
-Tricky
-Grade 5 - seemed to be just right (age group)
-Liked competition
-Liked first game more - liked working as a collective team
-Would enjoy more people on team
-One team discussed, other team delegated
-Face up: liked being able to see the words 
-Cards unsure: one person still decides
-Screen was squashed for space
+> Tricky
+> Grade 5 - seemed to be just right (age group)
+> Liked competition
+> Liked first game more - liked working as a collective team
+> Would enjoy more people on team
+> One team discussed, other team delegated
+> Face up: liked being able to see the words 
+> Cards unsure: one person still decides
+> Screen was squashed for space
 
 ### Teacher Surveys
 
