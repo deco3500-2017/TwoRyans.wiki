@@ -11,6 +11,7 @@
 
 **Ryan dW:**
 - Compiled data of teacher surveys (trends, similarities & differences between teachers and their experiences etc)
+- Scheduled a meeting with a teacher to test the digital prototype via laptop (18/10)
 - Contacted potential users and arranged a testing date (22/10)
 - Troubleshooting issues with touchscreen 
 - Updated process wiki (ported from Dropbox -> Github)
