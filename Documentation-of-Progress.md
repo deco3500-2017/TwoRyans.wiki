@@ -122,7 +122,10 @@ After having initially had some trouble engaging the touchscreen properly, the i
 On 22/10/17, we commenced Digital Prototype User Testing.       
 Due to unforeseen circumstances that were only made apparent to us on the day, we were only able to test with two users at a time. This was unfortunate as the initial plan was to observe 4-8 users using the table at the same time, but we were still able to obtain and discover some interesting bits of insight. 
 
-Firstly, the users were told that the table was to be used in a learning environment, and that they were allowed to touch it and use it as they felt was natural. The two users commenced playing the 'game', and the following notes/observations were made at the time of playing the game: 
+Firstly, the users were told that the table was to be used in a learning environment, and that they were allowed to touch it and use it as they felt was natural. The two users commenced playing the 'game', and the following notes/observations were made at the time of playing the game:          
+
+[Digital Prototype User Testing Img1](https://puu.sh/y8eUA/2864928352.png)
+[Digital Prototype User Testing Img1](https://puu.sh/y8fdy/62f5013346.png) 
 
 **> General comments:**           
 > One of the boys is speaking, the other one isn't responding - very quiet           
@@ -140,11 +143,13 @@ Several questions were informally asked upon completion of the task, and notes w
 > A (user 1): It was a fun game, I liked sorting the words. English is my favourite subject!          
 > Q: And what about you, user 2?                   
 > A: I thought it was good but maths is my favourite subject. I would like to play a game where the corners are numbers and you have to sum the cards up in each corner to get the right answer.       
-> Q: I see, so you think you would enjoy a game that is more similar to your favourite subject at school?
-> A: Yeah, definitely! 
-
+> Q: I see, so you think you would enjoy a game that is more similar to your favourite subject at school?         
+> A: Yeah, definitely!              
 > Q: So you guys both have iPads, right? (Yes) Well, how did this screen feel compared to using your phone or tablets at home?          
-> A: It was quite hard to move some of the cards in the right place, especially trying to turn the cards around. The iPad we have at home is much easier and much smoother.      
+> A: It was quite hard to move some of the cards in the right place, especially trying to turn the cards around. The iPad we have at home is much easier and much smoother.            
+
+Please see the video at the link below of the Digital Prototype User Testing:              
+[Digital Prototype User Testing](https://drive.google.com/drive/folders/0BzpCenDzhk7VYTdFSG51a3hSSms?usp=sharing)              
 
 ### Summary 
 
