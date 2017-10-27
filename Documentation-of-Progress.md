@@ -151,10 +151,10 @@ Several questions were informally asked upon completion of the task, and notes w
 Please see the video at the link below of the Digital Prototype User Testing:              
 [Digital Prototype User Testing](https://drive.google.com/drive/folders/0BzpCenDzhk7VYTdFSG51a3hSSms?usp=sharing)              
 
-### Summary 
-
-** Further Testing **
+### Further Testing
 
 User testing on students for engagement in other subject matters, on teachers in order to determine UI and hardware constraints, as well as software refinements are all required within the next iterations.
 
 While students responded positively to the user interface, their engagement in other subjects such as Math, History and Science must be gauged with additional features such as the inclusion of multimedia such as pictures, sounds, and greater user interactivity. Furthermore, teachers must be user tested in order to determine the practicality of the table in classroom settings in terms of size and supervision required, as well as the software's ease of use in the administrative contexts of uploading packages and setting tasks. Finally, the software itself must go through several refinement processes to include further features such as the aforementioned as well as UI retextures, card physics, and unique key identification for user-made packages.
+
+### Summary 
