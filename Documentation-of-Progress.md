@@ -13,6 +13,47 @@ Overall the innovation showcase was a resounding success. It was great to get so
 - Category labels that rotate or display in multiple orientations.
 - Cards that become transparent over category labels or center button.
 
+### User Testing (Digital Prototype)
+22/10/17:      
+On 22/10/17, we commenced Digital Prototype User Testing.       
+Due to unforeseen circumstances that were only made apparent to us on the day, we were only able to test with two users at a time. This was unfortunate as the initial plan was to observe 4-8 users using the table at the same time, but we were still able to obtain and discover some interesting bits of insight. 
+
+Firstly, the users were told that the table was to be used in a learning environment, and that they were allowed to touch it and use it as they felt was natural. The two users commenced playing the 'game', and the following notes/observations were made at the time of playing the game:          
+
+![Digital Prototype User Testing Img1](https://puu.sh/y8eUA/2864928352.png)     
+     
+![Digital Prototype User Testing Img2](https://puu.sh/y8g4g/8e76afc0d1.jpg)           
+
+**> General comments:**           
+> One of the boys is speaking, the other one isn't responding - very quiet           
+> Getting through the game with fairly good pace, however are struggling with moving the correct cards due to laggy touchscreen         
+> Seeming a bit competitive, occasionally wanting to move each other's cards into different areas without consulting       
+> Had to move the cards out of the way to view the categories, forgetting categories occasionally    
+> Cards unsure about, occasional communication but nothing substantial          
+> Screen looked very large for just two users
+> Nearer to the end now, much more dialogue before deciding to commit to pressing the button - they want to be correct                  
+
+Several questions were informally asked upon completion of the task, and notes were taken on each, including:          
+> Q: What did you think of that, guys?          
+> A (both): That was fun!          
+> Q: What was fun about it?          
+> A (user 1): It was a fun game, I liked sorting the words. English is my favourite subject!          
+> Q: And what about you, user 2?                   
+> A: I thought it was good but maths is my favourite subject. I would like to play a game where the corners are numbers and you have to sum the cards up in each corner to get the right answer.       
+> Q: I see, so you think you would enjoy a game that is more similar to your favourite subject at school?         
+> A: Yeah, definitely!              
+> Q: So you guys both have iPads, right? (Yes) Well, how did this screen feel compared to using your phone or tablets at home?          
+> A: It was quite hard to move some of the cards in the right place, especially trying to turn the cards around. The iPad we have at home is much easier and much smoother.            
+
+Please see the video at the link below of the Digital Prototype User Testing:              
+[Digital Prototype User Testing](https://drive.google.com/drive/folders/0BzpCenDzhk7VYTdFSG51a3hSSms?usp=sharing) 
+
+# Update post-touchscreen issue
+17/10/17: 
+After having initially had some trouble engaging the touchscreen properly, the issue was resolved. After the appropriate drivers were installed and a full reboot was done, the screen was working as expected and we were able to start doing some testing of our own.    
+
+Evidence of pre-user testing development: [Prototype Devlopment](https://drive.google.com/file/d/0B4o5sQ5TIDSeZUNjZmpZSUNrdUU/view?usp=sharing)  
+
 ## Standup 3 Agenda
 **Ryan P:**
 - Implemented save/load feature on the prototype.
@@ -31,6 +72,33 @@ Overall the innovation showcase was a resounding success. It was great to get so
 - researched designing for children
 - compiled new colour schemes and fonts
 - rehauled gui + skins of buttons, interactables in unity
+
+### Teacher Surveys
+
+05/10/17:      
+Throughout the weeks commencing 26/09 and 03/10, we conducted teacher surveys. We got in touch with four teachers, with experience ranging from 1 year to over 25 years, to find out how best to integrate our software with their learning environments. The survey questions were as follow: 
+
+_How long have you been teaching for?_          
+_Do you teach the same class for a whole day, or a specific subject (please specify if a specific subject)?_         
+_How much time would expect to spend preparing an average lesson plan? _         
+_Describe your current process for drafting a lesson plan?_         
+_How familiar are you with interactive technologies?_         
+_Which concept(s) are the least engaging for students in your opinion (please name at least one)? _         
+_Which concept(s) are the most difficult for students to understand in your opinion (please name at least one)? _     
+_Which concept(s) are the most engaging for students in your opinion (please name at least one)? _         
+_What are some challenges you face when trying to facilitate group work in your classroom? _         
+_What topics do you normally structure group learning activities around?_         
+_Give one example of a group activity. _         
+_What do you think are the benefits of group learning activities? _          
+_What do you think are the pitfalls of group learning activities? _
+ 
+Of the four teachers surveyed, one politely declined to have their audio recorded, but we have a full transcription available at the Google Drive link below. The rest of the audio files can be found at this link:       
+[Teacher Survey Audio Files](https://drive.google.com/open?id=0BzpCenDzhk7VRmhza000bFI1UTA)
+
+### Building the Software (Paper -> Digital Prototype)  
+09/10/17:          
+During the week commencing 09/10, we started testing using the interactive table's screen with mixed results - while the program ran smoothly and as expected, we were unable to properly get the touchscreen aspect to engage, and will investigate this on 17/10.     
+[Digital Prototype Demo (No Touchscreen)](https://drive.google.com/open?id=0BzpCenDzhk7VMWRxOGE2cmpkNU0)     
 
 ## The Process So Far
 ### Paper Prototype
@@ -84,83 +152,4 @@ These were the shorthand notes that were taken during the process, which have si
 > Screen was squashed for space    
 
 Lastly, since our target users are under the age of 18, it was paramount that we obtained consent from the guardians of the children, which can be found at the following link:     
-[Consent Forms Paper Prototype Testing](https://drive.google.com/open?id=0BzpCenDzhk7VY2UySTF5Q21Zb3M)
-
-### Teacher Surveys
-
-05/10/17:      
-Throughout the weeks commencing 26/09 and 03/10, we conducted teacher surveys. We got in touch with four teachers, with experience ranging from 1 year to over 25 years, to find out how best to integrate our software with their learning environments. The survey questions were as follow: 
-
-_How long have you been teaching for?_          
-_Do you teach the same class for a whole day, or a specific subject (please specify if a specific subject)?_         
-_How much time would expect to spend preparing an average lesson plan? _         
-_Describe your current process for drafting a lesson plan?_         
-_How familiar are you with interactive technologies?_         
-_Which concept(s) are the least engaging for students in your opinion (please name at least one)? _         
-_Which concept(s) are the most difficult for students to understand in your opinion (please name at least one)? _     
-_Which concept(s) are the most engaging for students in your opinion (please name at least one)? _         
-_What are some challenges you face when trying to facilitate group work in your classroom? _         
-_What topics do you normally structure group learning activities around?_         
-_Give one example of a group activity. _         
-_What do you think are the benefits of group learning activities? _          
-_What do you think are the pitfalls of group learning activities? _
- 
-Of the four teachers surveyed, one politely declined to have their audio recorded, but we have a full transcription available at the Google Drive link below. The rest of the audio files can be found at this link:       
-[Teacher Survey Audio Files](https://drive.google.com/open?id=0BzpCenDzhk7VRmhza000bFI1UTA)
-
-### Building the Software (Paper -> Digital Prototype)  
-09/10/17:          
-During the week commencing 09/10, we started testing using the interactive table's screen with mixed results - while the program ran smoothly and as expected, we were unable to properly get the touchscreen aspect to engage, and will investigate this on 17/10.     
-[Digital Prototype Demo (No Touchscreen)](https://drive.google.com/open?id=0BzpCenDzhk7VMWRxOGE2cmpkNU0)
-
-### Update post-touchscreen issue
-17/10/17: 
-After having initially had some trouble engaging the touchscreen properly, the issue was resolved. After the appropriate drivers were installed and a full reboot was done, the screen was working as expected and we were able to start doing some testing of our own. 
-
-### User Testing (Digital Prototype)
-22/10/17:      
-On 22/10/17, we commenced Digital Prototype User Testing.       
-Due to unforeseen circumstances that were only made apparent to us on the day, we were only able to test with two users at a time. This was unfortunate as the initial plan was to observe 4-8 users using the table at the same time, but we were still able to obtain and discover some interesting bits of insight. 
-
-Firstly, the users were told that the table was to be used in a learning environment, and that they were allowed to touch it and use it as they felt was natural. The two users commenced playing the 'game', and the following notes/observations were made at the time of playing the game:          
-
-![Digital Prototype User Testing Img1](https://puu.sh/y8eUA/2864928352.png)     
-     
-![Digital Prototype User Testing Img2](https://puu.sh/y8g4g/8e76afc0d1.jpg)           
-
-**> General comments:**           
-> One of the boys is speaking, the other one isn't responding - very quiet           
-> Getting through the game with fairly good pace, however are struggling with moving the correct cards due to laggy touchscreen         
-> Seeming a bit competitive, occasionally wanting to move each other's cards into different areas without consulting       
-> Had to move the cards out of the way to view the categories, forgetting categories occasionally    
-> Cards unsure about, occasional communication but nothing substantial          
-> Screen looked very large for just two users
-> Nearer to the end now, much more dialogue before deciding to commit to pressing the button - they want to be correct                  
-
-Several questions were informally asked upon completion of the task, and notes were taken on each, including:          
-> Q: What did you think of that, guys?          
-> A (both): That was fun!          
-> Q: What was fun about it?          
-> A (user 1): It was a fun game, I liked sorting the words. English is my favourite subject!          
-> Q: And what about you, user 2?                   
-> A: I thought it was good but maths is my favourite subject. I would like to play a game where the corners are numbers and you have to sum the cards up in each corner to get the right answer.       
-> Q: I see, so you think you would enjoy a game that is more similar to your favourite subject at school?         
-> A: Yeah, definitely!              
-> Q: So you guys both have iPads, right? (Yes) Well, how did this screen feel compared to using your phone or tablets at home?          
-> A: It was quite hard to move some of the cards in the right place, especially trying to turn the cards around. The iPad we have at home is much easier and much smoother.            
-
-Please see the video at the link below of the Digital Prototype User Testing:              
-[Digital Prototype User Testing](https://drive.google.com/drive/folders/0BzpCenDzhk7VYTdFSG51a3hSSms?usp=sharing)              
-
-### Further Testing
-
-User testing on students for engagement in other subject matters, on teachers in order to determine UI and hardware constraints, as well as software refinements are all required within the next iterations.
-
-While students responded positively to the user interface, their engagement in other subjects such as Math, History and Science must be gauged with additional features such as the inclusion of multimedia such as pictures, sounds, and greater user interactivity. Furthermore, teachers must be user tested in order to determine the practicality of the table in classroom settings in terms of size and supervision required, as well as the software's ease of use in the administrative contexts of uploading packages and setting tasks. Finally, the software itself must go through several refinement processes to include further features such as the aforementioned as well as UI retextures, card physics, and unique key identification for user-made packages.
-
-### Summary 
-We set out to combat two common dilemmas faced by teachers. The first was the lack of interest and engagement students tend to exhibit in content-heavy core subjects such as English and the second was the difficult practicalities involved in collaborative learning. Getting students to work together and engage in collective learning can require an immense level of supervision and preparation for teachers, and disengagement further complicates the activity.
-
-Our product ZORE aims to solve these problems by providing an innovative, interactive learning tool for teachers that will cement students' knowledge on facts from any number of academic disciplines on a collaborative platform, while ensuring that each student is actively participating. 
-
-We believe that we have demonstrated this effectively through the user testing of our various paper and digital prototypes.
+[Consent Forms Paper Prototype Testing](https://drive.google.com/open?id=0BzpCenDzhk7VY2UySTF5Q21Zb3M)   
