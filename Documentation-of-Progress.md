@@ -2,6 +2,17 @@
 ***
 # ZORE
 
+## Innovation Showcase
+Overall the innovation showcase was a resounding success. It was great to get some feedback from other designers about directions we could take ZORE in the future and how we might go about furthering our user-centered design process. Attendees seemed impressed with the overall concept and weren't surprised that our user-testing with students had yielded mostly positive results. The overwhelming consensus for the direction of future research was that it should be focused on ensuring the product could easily be used by teachers. Despite this some encouraging feedback was also provided about our project being very appropriate for the problem space (interactive learning in the classroom). Positive feedback was particularly offered for keeping the design of the prototype as broad as possible so that it could be applied to multiple areas of the school syllabus.
+
+**Feedback From Innovation Showcase**
+- Add in feature to provide longterm feedback/statistics to teachers.
+- Investigate more appropriate colour schemes for target audience.
+- Conduct more user testing (with teachers).
+- Improved UI for package creation (potentially with the ability to import/export info through an excel spreadsheet or similar).
+- Category labels that rotate or display in multiple orientations.
+- Cards that become transparent over category labels or center button.
+
 ## Standup 3 Agenda
 **Ryan P:**
 - Implemented save/load feature on the prototype.
@@ -104,11 +115,4 @@ During the week commencing 09/10, we started testing using the interactive table
 
 ### User Testing (Digital Prototype)
 22/10/17:      
-We conducted user testing with a high fidelity software prototype with some children aged between 10-12. From this, it was observed that girls preferred working in a team while boys preferred competitiveness.
-
-The physical hardware was not up to the standard 10-12 year olds would expect - from a touchscreen perspective existing products such as iPads provided better tactile feedback.
-Generally kids found it an enjoyable game to play.
-
-
-### Summary
-User testing on students for engagement in other subject matters, on teachers in order to determine UI and hardware constraints, as well as software refinements are all required within the next iterations.
+Planned for 22/10 - this section to be updated after testing. 
