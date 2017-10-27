@@ -125,10 +125,8 @@ Due to unforeseen circumstances that were only made apparent to us on the day, w
 Firstly, the users were told that the table was to be used in a learning environment, and that they were allowed to touch it and use it as they felt was natural. The two users commenced playing the 'game', and the following notes/observations were made at the time of playing the game:          
 
 ![Digital Prototype User Testing Img1](https://puu.sh/y8eUA/2864928352.png)     
-
-Image 2           
      
-![Digital Prototype User Testing Img2](https://puu.sh/y8g4g/8e76afc0d1.png)           
+![Digital Prototype User Testing Img2](https://puu.sh/y8g4g/8e76afc0d1.jpg)           
 
 **> General comments:**           
 > One of the boys is speaking, the other one isn't responding - very quiet           
