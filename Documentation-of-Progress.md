@@ -144,4 +144,8 @@ Several questions were informally asked upon completion of the task, and notes w
 > A: Yeah, definitely! 
 
 > Q: So you guys both have iPads, right? (Yes) Well, how did this screen feel compared to using your phone or tablets at home?          
-> A: It was quite hard to move some of the cards in the right place, especially trying to turn the cards around. The iPad we have at home is much easier and much smoother.           
+> A: It was quite hard to move some of the cards in the right place, especially trying to turn the cards around. The iPad we have at home is much easier and much smoother.      
+
+### Summary
+## Further Testing
+User testing on students for engagement in other subject matters, on teachers in order to determine UI and hardware constraints, as well as software refinements are all required within the next iterations.    
