@@ -113,6 +113,13 @@ Of the four teachers surveyed, one politely declined to have their audio recorde
 During the week commencing 09/10, we started testing using the interactive table's screen with mixed results - while the program ran smoothly and as expected, we were unable to properly get the touchscreen aspect to engage, and will investigate this on 17/10.     
 [Digital Prototype Demo (No Touchscreen)](https://drive.google.com/open?id=0BzpCenDzhk7VMWRxOGE2cmpkNU0)
 
+### Update post-touchscreen issue
+17/10/17: 
+After having initially had some trouble engaging the touchscreen properly, the issue was resolved. After the appropriate drivers were installed and a full reboot was done, the screen was working as expected and we were able to start doing some testing of our own. 
+
 ### User Testing (Digital Prototype)
 22/10/17:      
-Planned for 22/10 - this section to be updated after testing. 
+On 22/10/17, we commenced Digital Prototype User Testing.       
+Due to unforeseen circumstances that were only made apparent to us on the day, we were only able to test with two users at a time. This was unfortunate as the initial plan was to observe 4-8 users using the table at the same time, but we were still able to obtain and discover some interesting bits of insight. 
+
+Firstly 
