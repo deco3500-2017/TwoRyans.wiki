@@ -104,4 +104,11 @@ During the week commencing 09/10, we started testing using the interactive table
 
 ### User Testing (Digital Prototype)
 22/10/17:      
-Planned for 22/10 - this section to be updated after testing. 
+We conducted user testing with a high fidelity software prototype with some children aged between 10-12. From this, it was observed that girls preferred working in a team while boys preferred competitiveness.
+
+The physical hardware was not up to the standard 10-12 year olds would expect - from a touchscreen perspective existing products such as iPads provided better tactile feedback.
+Generally kids found it an enjoyable game to play.
+
+
+### Summary
+User testing on students for engagement in other subject matters, on teachers in order to determine UI and hardware constraints, as well as software refinements are all required within the next iterations.
