@@ -22,7 +22,7 @@ Firstly, the users were told that the table was to be used in a learning environ
 
 ![Digital Prototype User Testing Img1](https://puu.sh/y8eUA/2864928352.png)     
      
-![Digital Prototype User Testing Img2](https://puu.sh/y8g4g/8e76afc0d1.jpg)           
+![Digital Prototype User Testing Img2](https://i.imgur.com/XE7QOOQ.png)           
 
 **> General comments:**           
 > One of the boys is speaking, the other one isn't responding - very quiet           
