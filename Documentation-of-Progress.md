@@ -122,4 +122,26 @@ After having initially had some trouble engaging the touchscreen properly, the i
 On 22/10/17, we commenced Digital Prototype User Testing.       
 Due to unforeseen circumstances that were only made apparent to us on the day, we were only able to test with two users at a time. This was unfortunate as the initial plan was to observe 4-8 users using the table at the same time, but we were still able to obtain and discover some interesting bits of insight. 
 
-Firstly 
+Firstly, the users were told that the table was to be used in a learning environment, and that they were allowed to touch it and use it as they felt was natural. The two users commenced playing the 'game', and the following notes/observations were made at the time of playing the game: 
+
+**> General comments:**           
+> One of the boys is speaking, the other one isn't responding - very quiet           
+> Getting through the game with fairly good pace, however are struggling with moving the correct cards due to laggy touchscreen         
+> Seeming a bit competitive, occasionally wanting to move each other's cards into different areas without consulting       
+> Had to move the cards out of the way to view the categories, forgetting categories occasionally    
+> Cards unsure about, occasional communication but nothing substantial          
+> Screen looked very large for just two users
+> Nearer to the end now, much more dialogue before deciding to commit to pressing the button - they want to be correct                  
+
+Several questions were informally asked upon completion of the task, and notes were taken on each, including:          
+> Q: What did you think of that, guys?          
+> A (both): That was fun!          
+> Q: What was fun about it?          
+> A (user 1): It was a fun game, I liked sorting the words. English is my favourite subject!          
+> Q: And what about you, user 2?                   
+> A: I thought it was good but maths is my favourite subject. I would like to play a game where the corners are numbers and you have to sum the cards up in each corner to get the right answer.       
+> Q: I see, so you think you would enjoy a game that is more similar to your favourite subject at school?
+> A: Yeah, definitely! 
+
+> Q: So you guys both have iPads, right? (Yes) Well, how did this screen feel compared to using your phone or tablets at home?          
+> A: It was quite hard to move some of the cards in the right place, especially trying to turn the cards around. The iPad we have at home is much easier and much smoother.           
